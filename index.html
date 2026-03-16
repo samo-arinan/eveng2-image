@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>eveng2-image</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: #111; color: #eee; font-family: monospace; padding: 16px; }
+    h1 { font-size: 18px; margin-bottom: 4px; }
+    p.desc { font-size: 12px; color: #888; margin-bottom: 12px; }
+    #status { font-size: 14px; margin-bottom: 12px; }
+    canvas { display: block; border: 1px solid #444; margin-bottom: 12px; }
+    .patterns { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    button {
+      background: #333; color: #eee; border: 1px solid #555;
+      padding: 6px 12px; cursor: pointer; font-family: monospace; font-size: 13px;
+    }
+    button:hover { background: #444; }
+    button:disabled { opacity: 0.5; cursor: default; }
+    #btn-send { background: #1a4; border-color: #2c6; padding: 8px 24px; font-size: 14px; }
+    #result { font-size: 14px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>eveng2-image</h1>
+  <p class="desc">Even G2 グラスへの画像表示サンプル</p>
+
+  <div id="status">初期化中...</div>
+
+  <!-- canvas サイズは JS 側で IMG_W × IMG_H に設定される -->
+  <canvas id="preview"></canvas>
+
+  <div class="patterns">
+    <button data-pattern="gradient">グラデーション</button>
+    <button data-pattern="checker">チェッカー</button>
+    <button data-pattern="text">テキスト</button>
+    <button data-pattern="circles">同心円</button>
+    <button data-pattern="white">全白</button>
+    <button data-pattern="black">全黒</button>
+  </div>
+
+  <button id="btn-send">G2 に送信</button>
+  <div id="result"></div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

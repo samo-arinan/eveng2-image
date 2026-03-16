@@ -1,0 +1,22 @@
+{
+  "name": "eveng2-image",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "serve dist --listen 3333",
+    "qr": "evenhub qr --url \"http://$TAILSCALE_IP:3333\""
+  },
+  "dependencies": {
+    "@evenrealities/even_hub_sdk": "latest"
+  },
+  "devDependencies": {
+    "@evenrealities/evenhub-cli": "^0.1.5",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0",
+    "vite-plugin-singlefile": "^2.0.0",
+    "serve": "^14.0.0"
+  }
+}

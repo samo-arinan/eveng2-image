@@ -1,0 +1,7 @@
+node_modules/
+dist/
+# QR コードには Tailscale IP が含まれるため除外
+qr.png
+# 環境変数ファイル（API キー等）
+.env
+.env.local
